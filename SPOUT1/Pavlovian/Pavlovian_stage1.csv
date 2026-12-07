@@ -67,3 +67,6 @@ Timeout(min),60
 MaxRewards,0
 MaxTrials,0
 TaskStartDelay,0
+DataSavedTo,
+Arduino Code,teensy1spout.ino
+MATLAB Code,SPOUT1
