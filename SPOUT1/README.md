@@ -5,10 +5,10 @@ Settings files for the one spout tasks, one folder per task. Load a file in `SPO
 | Task | Stage | What it does |
 |---|---|---|
 | Go-NoGo | [Stage 1](Go-NoGo/Go-NoGo_stage1_Settings.csv) | Lick training with the ratio task: one lick within 1 s after the cue gives a reward. ITI 8.5 s, 30 min. |
-| Go-NoGo | [Stage 2](Go-NoGo/Go-NoGo_stage2_Settings.csv) | Go-Nogo task with Go trials only: one lick within 1 s after the cue gives a reward. |
-| Go-NoGo | [Stage 3](Go-NoGo/Go-NoGo_stage3_Settings.csv) | Go and Nogo trials. Go: one lick within 1 s. Nogo: no lick for 250 ms. |
+| Go-NoGo | [Stage 2](Go-NoGo/Go-NoGo_stage2_Settings.csv) | Go-Nogo task with Go trials only: one lick within 1 s after the cue gives a reward. 60 min. |
+| Go-NoGo | [Stage 3](Go-NoGo/Go-NoGo_stage3_Settings.csv) | Go and Nogo blocks of 1 to 3 trials. Go: one lick within 1 s. Nogo: no lick for 250 ms. A wrong trial gives a 4.5 s no reward outcome. |
 | Go-NoGo | [Stage 4](Go-NoGo/Go-NoGo_stage4_Settings.csv) | Nogo: no lick for 500 ms. |
-| Go-NoGo | [Stage 5](Go-NoGo/Go-NoGo_stage5_Settings.csv) | Nogo: no lick for 1 s. Blocks of 1 to 3 trials, 4.5 s no reward outcome, 60 min. |
+| Go-NoGo | [Stage 5](Go-NoGo/Go-NoGo_stage5_Settings.csv) | Nogo: no lick for 1 s. |
 | Stop-Signal | [Stage 1](Stop-Signal/Stop-Signal_stage1_Settings.csv) | Lick training with the ratio task: one lick after a 100 ms cue gives a reward. ITI 6.5 to 7.5 s. |
 | Stop-Signal | [Stage 2](Stop-Signal/Stop-Signal_stage2_Settings.csv) | One lick within 1.5 s. A miss gives a 45 s no reward outcome. |
 | Stop-Signal | [Stage 3](Stop-Signal/Stop-Signal_stage3_Settings.csv) | Stop-signal task: 3 to 5 reward trials, then one stop trial. Response window 1 s. The stop cue comes at the start of the response window (stop onset 0 ms). |
