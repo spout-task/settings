@@ -7,22 +7,21 @@ change parameters without recompiling the firmware.
 
 ## Contents
 
-```
-SPOUT1/
-  Pavlovian/
-    Pavlovian_stage1_Settings.csv
-SPOUT2/
-  uninstructed_LL-LR/
-    uninstructed_LL-LR_stage4_Settings.csv
-```
+One folder per task, with one settings file per training stage (`<task>_stage<N>_Settings.csv`).
+The README in each system folder explains what every stage does: [SPOUT1](SPOUT1/README.md), [SPOUT2](SPOUT2/README.md).
 
-| File | System | Task | What it is |
+| Folder | System | Task | Stages |
 |---|---|---|---|
-| [`SPOUT1/Pavlovian/Pavlovian_stage1_Settings.csv`](SPOUT1/Pavlovian/Pavlovian_stage1_Settings.csv) | SPOUT1 | Pavlovian conditioning | Training stage 1 |
-| [`SPOUT2/uninstructed_LL-LR/uninstructed_LL-LR_stage4_Settings.csv`](SPOUT2/uninstructed_LL-LR/uninstructed_LL-LR_stage4_Settings.csv) | SPOUT2 | Uninstructed lick left, lick right | Training stage 4 |
-
-A library with settings files for every task and training stage is in preparation and will be added
-here, one folder per task.
+| [`SPOUT1/Go-NoGo`](SPOUT1/Go-NoGo) | SPOUT1 | Go-Nogo | 5 |
+| [`SPOUT1/Stop-Signal`](SPOUT1/Stop-Signal) | SPOUT1 | Stop-signal | 4 |
+| [`SPOUT1/FR`](SPOUT1/FR) | SPOUT1 | Fixed ratio | 3 |
+| [`SPOUT1/PR`](SPOUT1/PR) | SPOUT1 | Progressive ratio | 1 |
+| [`SPOUT1/Pavlovian`](SPOUT1/Pavlovian) | SPOUT1 | Pavlovian conditioning | 1 |
+| [`SPOUT2/LLLR_uninstructed`](SPOUT2/LLLR_uninstructed) | SPOUT2 | Uninstructed lick left, lick right | 6 |
+| [`SPOUT2/LLLR_instructed`](SPOUT2/LLLR_instructed) | SPOUT2 | Instructed lick left, lick right | 5 |
+| [`SPOUT2/2ABT`](SPOUT2/2ABT) | SPOUT2 | Two armed bandit | 3 |
+| [`SPOUT2/Delayed-Response`](SPOUT2/Delayed-Response) | SPOUT2 | Delayed response | 5 |
+| [`SPOUT2/Pavlovian`](SPOUT2/Pavlovian) | SPOUT2 | Pavlovian conditioning | 1 |
 
 ## Format
 
