@@ -1,3 +1,15 @@
+### Tasks
+
+One task switch is on at a time.
+The labels of block A and block B change with the task, for example `Block Go` and `Block Nogo`.
+
+| GUI field | Settings file | What it does |
+|---|---|---|
+| `Go-Nogo` | `taskGoNogo` | Go-Nogo task. Go: lick at least # Go licks times. Nogo: do not lick for Nogo duration. |
+| `Stop-signal` | `taskStop` | Stop-signal task. Reward: lick at least # Selection licks times. Stop: stop licking after the stop cue. |
+| `Ratio` | `taskRatio` | Ratio task. Make the required number of licks within Selection duration. |
+| `Pavlovian` | `taskPavlovianCond` | Pavlovian task. CS+ is rewarded with Rewarded trials (%), CS minus is never rewarded. |
+
 Predefined settings files
 
 SPOUT1 tasks with training steps
