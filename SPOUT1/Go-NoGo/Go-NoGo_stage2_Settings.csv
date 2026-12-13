@@ -2,12 +2,12 @@ taskGoNogo,on
 taskStop,off
 taskRatio,off
 taskPavlovianCond,off
-MinBlock,1
-MaxBlock,3
-MinBlockA,1
-MaxBlockA,3
-MinBlockB,1
-MaxBlockB,3
+MinBlock,0
+MaxBlock,0
+MinBlockA,9999
+MaxBlockA,9999
+MinBlockB,0
+MaxBlockB,0
 CueTime(ms),500
 CuePenalty(ms),0
 SelectionTime(ms),1000
@@ -24,7 +24,7 @@ MaxReward(ms),35
 RewardStep,1
 RewardProbability,100
 RewardDelay(ms),0
-SpoutStart,0
+SpoutStart,1
 ACueFreq(hz),6000
 BCueFreq(hz),14000
 DurationErrorLight,1
