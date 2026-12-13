@@ -1,0 +1,7 @@
+Predefined settings files
+
+SPOUT1 tasks with training steps
+Go-Nogo	taskGoNogo	Go-Nogo task. Go: lick at least # Go licks times. Nogo: do not lick for Nogo duration.
+Stop-signal	taskStop	Stop-signal task. Reward: lick at least # Selection licks times. Stop: stop licking after the stop cue.
+Ratio	taskRatio	Ratio task. Make the required number of licks within Selection duration.
+Pavlovian	taskPavlovianCond	Pavlovian task. CS+ is rewarded with Rewarded trials (%), CS minus is never rewarded.
